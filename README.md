@@ -1,5 +1,5 @@
 <h1 align="center">Hello 👋, I'm Prince Kongo</h1>
-<h3 align="center">I am a Software Engineer</h3>
+<h3 align="center">I am a Software Engineer and Product Designer</h3>
 
 <!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=kaykongo" alt="kaykongo" /></a> </p> -->
 
